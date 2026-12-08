@@ -9,8 +9,11 @@ const SEARCH = ['custNo', 'custName', 'address', 'payterms'];
 
 export default function Customers() {
   const { can } = useAuth();
+  
   const { customers, setDeleted } = useData();
+  
   const { list, search, setSearch, tabs } = useList(customers, SEARCH);
+  
   const [editing, setEditing] = useState(null);     // { row, original }
   const [confirm, setConfirm] = useState(null);
 
