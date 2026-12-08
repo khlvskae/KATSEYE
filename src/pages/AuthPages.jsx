@@ -23,8 +23,11 @@ function AuthLayout({ eyebrow, heading, children }) {
 
 export function Login() {
   const { signIn, notice, setNotice } = useAuth();
+  
   const navigate = useNavigate();
+  
   const [email, setEmail] = useState('');
+  
   const [password, setPassword] = useState('');
   const [remember, setRemember] = useState(true);
   const [errors, setErrors] = useState({});
