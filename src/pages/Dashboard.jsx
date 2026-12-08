@@ -19,10 +19,14 @@ const ROLE_TEXT = {
 
 export default function Dashboard() {
   const auth = useAuth();
+  
   const d = useData();
+ 
   const active = list => list.filter(r => !r.isDeleted);
 
+ 
   const activeSales = active(d.sales);
+  
   const revenue = activeSales.reduce((sum, s) => sum + saleTotal(s, d.sDetails, d.prices), 0);
   const collected = activeSales.reduce((sum, s) => sum + salePaid(s.transNo, d.payments), 0);
 
