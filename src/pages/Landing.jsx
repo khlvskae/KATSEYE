@@ -5,8 +5,11 @@ import FeatureTabs from '../components/FeatureTabs';
 
 const MODULES = [
   { cls: 'fc-1', n: '01', name: 'Customers', title: 'Customer Management', text: 'Accounts, addresses and payment terms, with a full edit and delete history.' },
+  
   { cls: 'fc-2', n: '02', name: 'Products', title: 'Product Management', text: 'Product catalog, units, and price history by effective date.' },
+ 
   { cls: 'fc-3', n: '03', name: 'People', title: 'Human Resources', text: "Employees, jobs, departments and each person's job history." },
+ 
   { cls: 'fc-4', n: '04', name: 'Sales', title: 'Sales Management', text: 'Transactions, line items and payments, priced from the product history.' },
 ];
 
