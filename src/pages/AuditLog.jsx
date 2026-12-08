@@ -27,8 +27,11 @@ export default function AuditLog() {
   const load = useCallback(async f => {
     setRows(null); setError('');
     let q = supabase.from('audit_log').select('*').order('audit_id', { ascending: false }).limit(300);
+   
     if (f.table) q = q.eq('table_name', f.table);
+    
     if (f.action) q = q.eq('action', f.action);
+    
     if (f.user) q = q.ilike('action_by', `%${f.user}%`);
     if (f.from) q = q.gte('action_at', `${f.from}T00:00:00`);
     if (f.to) q = q.lte('action_at', `${f.to}T23:59:59`);
