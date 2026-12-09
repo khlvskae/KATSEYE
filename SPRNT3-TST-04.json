@@ -1,0 +1,15 @@
+{
+  "task_id": "S3-TST-04",
+  "sprint": 3,
+  "role": "Tester",
+  "assignee": "Villanueva",
+  "title": "Salary visibility and HR per-right permission tests",
+  "status": "Passed with Findings",
+  "tested_on": "2026-12-09",
+  "app_url": "http://localhost:5173/users",
+  "observations": [
+    "Configured Dawn Dawn (dawnvillanueva043@gmail.com, USER role) with 12 of 41 rights and left View Job History and Delete rights unchecked.",
+    "Confirmed salary and job history remain hidden/restricted without View Job History while employee creation works without salary exposure.",
+    "Noted USER vs. ADMIN edit behavior difference on Departments (created CAL · Cybersecurity, but editing did not behave like an ADMIN account)."
+  ]
+}
