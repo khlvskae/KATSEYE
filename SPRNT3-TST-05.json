@@ -1,0 +1,13 @@
+{
+  "task_id": "S3-TST-05",
+  "sprint": 3,
+  "role": "Tester",
+  "assignee": "Villanueva",
+  "title": "Regression test of Sprints 1-2",
+  "status": "Passed",
+  "tested_on": "2026-12-09",
+  "app_url": "http://localhost:5173/users",
+  "observations": [
+    "Verified Sprint 1 navigation, role/rights management on User Management, and Sprint 2 core workflows remained intact after Sprint 3 HR changes."
+  ]
+}
