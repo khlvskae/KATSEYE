@@ -1,0 +1,11 @@
+{
+  "row": 21,
+  "taskId": "S1-TST-03",
+  "sprint": 1,
+  "week": 2,
+  "role": "Tester",
+  "assignedTo": "Villanueva",
+  "task": "Test cases: User Management (add, edit, block/unblock, approve, designate admin; Admin cannot see or edit Superadmin; last-superadmin guard)",
+  "dueSprintDay": 8,
+  "status": "Passed"
+}
