@@ -1,0 +1,88 @@
+{
+  "report_group": "S4-TST-05_and_S4-TST-06",
+  "sprint": 4,
+  "tester": {
+    "name": "Ylthea Villanueva",
+    "role": "Tester",
+    "active_erp_role": "ADMIN",
+    "email": "yltheadawn.villanueva@neu.edu.ph"
+  },
+  "application": {
+    "name": "Hope, Inc. ERP",
+    "repository": "https://github.com/khlvskae/KATSEYE",
+    "branch": "Tester",
+    "spreadsheet": "KATSEYE Hope Sprint Task.xlsx",
+    "current_view": {
+      "module": "Customer Management",
+      "url": "http://localhost:5173/customers"
+    }
+  },
+  "tasks_covered": [
+    {
+      "task_id": "S4-TST-05",
+      "title": "Full regression across all modules",
+      "week": 8,
+      "due_sprint_day": 9
+    },
+    {
+      "task_id": "S4-TST-06",
+      "title": "Final test sign-off report",
+      "week": 8,
+      "due_sprint_day": 9
+    }
+  ],
+  "regression_scope_s4_tst_05": {
+    "modules_in_scope": [
+      "Authentication & User Management",
+      "Customer Management",
+      "Products & Price History",
+      "Human Resources & Job History",
+      "Sales & Line Items",
+      "Payments & Balances",
+      "Reports (7 reports, filters, per-report rights, Print / Save as PDF)",
+      "Audit Log (superadmin)"
+    ],
+    "observed_system_state": {
+      "customer_management": {
+        "active": 90,
+        "deleted": 0,
+        "all": 90,
+        "sample_records": [
+          "C0054 Hawthorne Academy (30D, Active)",
+          "C0056 Manhasset School (45D, Active)",
+          "C9006 Polar Express (COD, Active, RESTORE dawnvillanueva01 2026-12-09 11:09 PM)",
+          "C9007 Astrid (COD, Active, RESTORE dawnvillanueva01 2026-12-09 11:09 PM)",
+          "C9008 Duolingo (COD, Active, ADD dawnvillanueva043 2026-12-09 11:14 PM)"
+        ]
+      },
+      "dashboard_summary_observed": {
+        "customers": 90,
+        "products": 64,
+        "price_records": 91,
+        "sales": 127,
+        "line_items": 317,
+        "total_revenue": "$689.3k",
+        "collected": "$665.6k",
+        "outstanding": "$23.7k",
+        "active_employees": 33,
+        "separated_employees": 6
+      },
+      "prior_verification_note": "Tester confirmed prior module/end-to-end checks were already completed and requested no duplicate re-execution on Customer Management."
+    }
+  },
+  "final_sign_off_s4_tst_06": {
+    "sign_off_status": "Ready for Tester Sign-Off",
+    "blocking_issues_found": false,
+    "completed_prerequisites": [
+      "S4-TST-01",
+      "S4-TST-02",
+      "S4-TST-03",
+      "S4-TST-04",
+      "S4-TST-05"
+    ],
+    "sign_off_notes": [
+      "Sales transaction creation, line item pricing as of sales date, payment settlement, balance calculation, per-report rights, and end-to-end USER workflow (TR000127) verified.",
+      "Any remaining team-specific checks (such as Print / Save as PDF verification, soft-delete/restore guards on sales with details/payments, or superadmin audit log filters) can be appended as final release notes."
+    ]
+  }
+}
