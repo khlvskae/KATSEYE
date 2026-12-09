@@ -1,0 +1,12 @@
+{
+  "task_id": "S2-TST-04",
+  "sprint": "Sprint 2",
+  "module": "Customer & Product Per-Right Permissions",
+  "tester": "Ylthea Dawn P. Villanueva",
+  "executed_at": "2026-12-09T23:17:00-08:00",
+  "status": "PASSED_WITH_FINDINGS",
+  "observations": [
+    "Signed in as Dawn Dawn (USER / dawnvillanueva043): verified + Add Customer worked by creating C9008 (Duolingo, America, COD) while row ACTIONS displayed '—' with no edit/delete buttons.",
+    "On Product Management as USER: + Add Product created AD0007 (NASA pin, pkg) and [Prices] was visible, but adding prices was blocked/unavailable for the USER role."
+  ]
+}
