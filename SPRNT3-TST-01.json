@@ -1,0 +1,14 @@
+{
+  "task_id": "S3-TST-01",
+  "sprint": 3,
+  "role": "Tester",
+  "assignee": "Villanueva",
+  "title": "Test cases: department and job",
+  "status": "Passed",
+  "tested_on": "2026-12-09",
+  "app_url": "http://localhost:5173/users",
+  "observations": [
+    "Created, edited, and restored department entries (SAL / Sasalele, SLS / Sales) with search filtering and audit stamps.",
+    "Created, edited, and soft-deleted job CBS (Data Analyst) on Human Resources."
+  ]
+}
