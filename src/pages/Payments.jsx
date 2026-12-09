@@ -22,12 +22,19 @@ export default function Payments() {
 }
 
 function PaymentList() {
+ 
   const { can } = useAuth();
+
   const { payments, sales, customers, setDeleted } = useData();
+
   const custOf = t => { const s = sales.find(x => x.transNo === t); return customers.find(c => c.custNo === s?.custNo)?.custName || '—'; };
+
   const fields = useMemo(() => ['orNo', 'transNo', 'payDate', r => custOf(r.transNo)], [sales, customers]); // eslint-disable-line react-hooks/exhaustive-deps
+ 
   const { list, search, setSearch, tabs } = useList(payments, fields);
+  
   const [editing, setEditing] = useState(null);
+  
   const sorted = [...list].sort((a, b) => (b.payDate || '').localeCompare(a.payDate || '') || b.orNo.localeCompare(a.orNo));
 
   return (
