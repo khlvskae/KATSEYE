@@ -1,0 +1,97 @@
+{
+  "report_group": "S4-TST-01_and_S4-TST-02",
+  "sprint": 4,
+  "tester": {
+    "name": "Ylthea Villanueva",
+    "role": "Tester",
+    "email": "yltheadawn.villanueva@neu.edu.ph"
+  },
+  "application": {
+    "name": "Hope, Inc. ERP",
+    "repository": "https://github.com/khlvskae/KATSEYE",
+    "branch": "Tester",
+    "modules_tested": [
+      "Sales",
+      "Payments"
+    ]
+  },
+  "tasks_covered": [
+    {
+      "task_id": "S4-TST-01",
+      "title": "Test cases: sales transaction and price-as-of-date",
+      "week": 7,
+      "due_sprint_day": 5
+    },
+    {
+      "task_id": "S4-TST-02",
+      "title": "Payment and balance tests",
+      "week": 8,
+      "due_sprint_day": 7
+    }
+  ],
+  "test_scenarios": {
+    "sales_transaction_and_price_as_of_date": [
+      {
+        "scenario_id": "TST-01-A",
+        "name": "Sales list search and new sale header creation",
+        "description": "Verify auto-numbered transaction generation, sales date selection, customer drop-down selection, salesperson drop-down selection, and search filtering on the Sales list.",
+        "expected_result": "New sale header saves with auto-generated transaction number, active status, audit stamp, and appears in search results."
+      },
+      {
+        "scenario_id": "TST-01-B",
+        "name": "Sale line items and price-as-of-date auto-fill",
+        "description": "Add, edit, and remove line items with product and quantity; verify unit price auto-fills from product price history effective on or before the sales date and computes line amount accurately.",
+        "expected_result": "Unit price matches the effective price as of the sales date rather than an unrelated future price, and line/transaction totals update accurately."
+      },
+      {
+        "scenario_id": "TST-01-C",
+        "name": "Sale and sale detail rights and delete rules",
+        "description": "Verify Sale and Sale Detail permissions and check delete behavior when a sale has line items or recorded payments.",
+        "expected_result": "Unauthorized actions are blocked, and delete rules enforce constraints on sales with line items or payments."
+      }
+    ],
+    "payment_and_balance_verification": [
+      {
+        "scenario_id": "TST-02-A",
+        "name": "Record payment against sales transaction",
+        "description": "Record full or partial payments against active transactions in Payments and verify payment metadata, status, and audit stamp.",
+        "expected_result": "Payment record persists and reduces the outstanding balance on the target transaction."
+      },
+      {
+        "scenario_id": "TST-02-B",
+        "name": "Balance view by transaction and by customer",
+        "description": "Verify total, paid, and remaining balance calculations in both transaction-level and customer-level balance views.",
+        "expected_result": "Paid amount and remaining balance accurately reflect recorded payments, reaching $0.00 and Paid status when settled in full."
+      },
+      {
+        "scenario_id": "TST-02-C",
+        "name": "Payment edit, delete, and search filtering",
+        "description": "Search payments by transaction/reference/customer, edit or delete payment entries where permitted, and confirm balance recalculation.",
+        "expected_result": "Balance views stay synchronized with payment changes."
+      }
+    ]
+  },
+  "observed_evidence": {
+    "reference_transaction": {
+      "transaction_no": "TR000127",
+      "sales_date": "2026-12-10",
+      "customer": "Hawthorne Academy (C0054)",
+      "salesperson": "Lancaster, Greta (00031)",
+      "line_item": {
+        "product": "MP0002 · Apple iPhone 3G",
+        "quantity": 1,
+        "unit_price": 126.72,
+        "line_amount": 126.72
+      },
+      "transaction_total": 126.72,
+      "paid_amount": 126.72,
+      "remaining_balance": 0.0,
+      "status": "Paid"
+    },
+    "reference_payment_search": {
+      "search_query": "127",
+      "matched_record": "OR000127 (2011-03-30, TR000090, Manhasset School, $4,519.52, Active)"
+    }
+  },
+  "status": "Completed"
+}
