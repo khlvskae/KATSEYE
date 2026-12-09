@@ -15,7 +15,7 @@ export const ALL_PERMS = {
   'reports.empJobHistory': 'Employee Job History', 'reports.topSales': 'Top Sales',
 };
 
-// Keep permission definitions centralized so UI guards and API handlers share one source of truth.
+// Keep permission checks side-effect free so callers can safely evaluate access multiple times.
 export const PERM_GROUPS = [
   { key: 'customers', label: 'Customer Management', view: 'customers.view', items: ['customers.add', 'customers.edit', 'customers.delete'] },
   { key: 'products', label: 'Product Management', view: 'products.view',
