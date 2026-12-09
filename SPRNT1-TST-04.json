@@ -1,0 +1,11 @@
+{
+  "row": 22,
+  "taskId": "S1-TST-04",
+  "sprint": 1,
+  "week": 2,
+  "role": "Tester",
+  "assignedTo": "Villanueva",
+  "task": "Permission matrix tests (superadmin/admin/user x each right), using registered and approved test accounts; menu, buttons and server all follow the rights",
+  "dueSprintDay": 9,
+  "status": "Passed"
+}
