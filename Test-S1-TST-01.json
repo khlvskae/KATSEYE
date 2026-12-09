@@ -1,0 +1,11 @@
+{
+  "row": 19,
+  "taskId": "S1-TST-01",
+  "sprint": 1,
+  "week": 1,
+  "role": "Tester",
+  "assignedTo": "Villanueva",
+  "task": "Sprint 1 test plan and acceptance criteria",
+  "dueSprintDay": 3,
+  "status": "Passed"
+}
