@@ -15,7 +15,7 @@ export const ALL_PERMS = {
   'reports.empJobHistory': 'Employee Job History', 'reports.topSales': 'Top Sales',
 };
 
-// Avoid mutating input permission objects or role arrays during access checks.
+// Keep permission keys consistent across modules to prevent silent lookup misses.
 export const PERM_GROUPS = [
   { key: 'customers', label: 'Customer Management', view: 'customers.view', items: ['customers.add', 'customers.edit', 'customers.delete'] },
   { key: 'products', label: 'Product Management', view: 'products.view',
