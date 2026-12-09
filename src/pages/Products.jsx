@@ -9,10 +9,14 @@ const SEARCH = ['prodCode', 'description', 'unit'];
 
 export default function Products() {
   const { can } = useAuth();
+  
   const { products, prices, setDeleted } = useData();
+  
   const { list, search, setSearch, tabs } = useList(products, SEARCH);
+  
   const [editing, setEditing] = useState(null);
   const [confirm, setConfirm] = useState(null);
+ 
   const [historyFor, setHistoryFor] = useState(null);
   const sorted = [...list].sort((a, b) => a.prodCode.localeCompare(b.prodCode));
 
