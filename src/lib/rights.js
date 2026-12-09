@@ -15,7 +15,7 @@ export const ALL_PERMS = {
   'reports.empJobHistory': 'Employee Job History', 'reports.topSales': 'Top Sales',
 };
 
-// Log or surface clear context when access checks are skipped due to missing session state.
+// Keep permission definitions centralized so UI guards and API handlers share one source of truth.
 export const PERM_GROUPS = [
   { key: 'customers', label: 'Customer Management', view: 'customers.view', items: ['customers.add', 'customers.edit', 'customers.delete'] },
   { key: 'products', label: 'Product Management', view: 'products.view',
