@@ -1,0 +1,16 @@
+{
+  "task_id": "S3-TST-06",
+  "sprint": 3,
+  "role": "Tester",
+  "assignee": "Villanueva",
+  "title": "Bug reports and fix verification",
+  "status": "Completed",
+  "tested_on": "2026-12-09",
+  "app_url": "http://localhost:5173/users",
+  "findings": [
+    {
+      "area": "Human Resources / Permissions",
+      "summary": "USER account with Edit Department right could create a department (CAL · Cybersecurity) but could not edit it like an ADMIN account despite Edit action visibility."
+    }
+  ]
+}
