@@ -1,0 +1,11 @@
+{
+  "row": 23,
+  "taskId": "S1-TST-05",
+  "sprint": 1,
+  "week": 2,
+  "role": "Tester",
+  "assignedTo": "Villanueva",
+  "task": "Automated smoke test: login and main page",
+  "dueSprintDay": 9,
+  "status": "Passed"
+}
