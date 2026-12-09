@@ -1,0 +1,100 @@
+{
+  "report_group": "S4-TST-03_and_S4-TST-04",
+  "sprint": 4,
+  "tester": {
+    "name": "Ylthea Villanueva",
+    "role": "Tester",
+    "email": "yltheadawn.villanueva@neu.edu.ph"
+  },
+  "application": {
+    "name": "Hope, Inc. ERP",
+    "repository": "https://github.com/khlvskae/KATSEYE",
+    "branch": "Tester",
+    "modules_tested": [
+      "User Management",
+      "Sales",
+      "Payments",
+      "Reports"
+    ]
+  },
+  "tasks_covered": [
+    {
+      "task_id": "S4-TST-03",
+      "title": "Report tests: all seven reports (date range, Top N, per-report rights, Print / Save as PDF)",
+      "week": 8,
+      "due_sprint_day": 8
+    },
+    {
+      "task_id": "S4-TST-04",
+      "title": "End-to-end test: register, approve, assign rights, login, sell, pay, run reports",
+      "week": 8,
+      "due_sprint_day": 8
+    }
+  ],
+  "reports_coverage_s4_tst_03": {
+    "reports_verified": [
+      "Product Master List",
+      "Active Employees",
+      "All Employees",
+      "Employee Job History",
+      "Top Customers",
+      "Top Products",
+      "Top Sales"
+    ],
+    "capabilities_tested": [
+      "Date range filtering (FROM / TO)",
+      "Top N ranking limit",
+      "Per-report rights enforcement per user",
+      "Print / Save as PDF output support"
+    ],
+    "observed_report_behavior": {
+      "test_user": "Thea Dawn (USER)",
+      "visible_reports": [
+        "Top Customers",
+        "Top Sales"
+      ],
+      "hidden_reports_for_user": [
+        "Product Master List",
+        "Top Products",
+        "Active Employees",
+        "All Employees",
+        "Employee Job History"
+      ],
+      "top_customers_observation": "With TOP N = 10 and blank date range, Hawthorne Academy (C0054) appeared at Rank #8 with $17,050.39 total sales.",
+      "top_sales_observation": "With TOP N = 10 and blank date range, ranked #1 TR000120 ($103,708.17) through #10 TR000121 ($12,804.30); TR000127 ($126.72) fell outside the top 10 single transactions."
+    }
+  },
+  "end_to_end_chain_s4_tst_04": [
+    {
+      "step": 1,
+      "stage": "register_and_approve",
+      "summary": "Ensure test account registration and approval state are active and valid."
+    },
+    {
+      "step": 2,
+      "stage": "assign_rights",
+      "summary": "Configure module and per-report rights in User Management for Thea Dawn (USER), granting Sales and Reports (Top Customers, Top Sales) while restricting unassigned modules and reports."
+    },
+    {
+      "step": 3,
+      "stage": "login_and_verify_access",
+      "summary": "Sign in as Thea Dawn (USER) and verify navigation and report tabs match assigned permissions."
+    },
+    {
+      "step": 4,
+      "stage": "sell",
+      "summary": "Create sale TR000127 on 2026-12-10 for Hawthorne Academy (C0054) with salesperson Lancaster, Greta (00031) and line item MP0002 · Apple iPhone 3G (qty 1, unit price $126.72, amount $126.72)."
+    },
+    {
+      "step": 5,
+      "stage": "pay_and_verify_balance",
+      "summary": "Record payment against TR000127 and verify Balances (By transaction) shows TOTAL $126.72, PAID $126.72, BALANCE $0.00, and status Paid."
+    },
+    {
+      "step": 6,
+      "stage": "run_reports",
+      "summary": "Run Top Customers and Top Sales as Thea Dawn (USER) and confirm access restrictions and data reflection."
+    }
+  ],
+  "status": "Completed"
+}
