@@ -1,0 +1,11 @@
+{
+  "row": 24,
+  "taskId": "S1-TST-06",
+  "sprint": 1,
+  "week": 2,
+  "role": "Tester",
+  "assignedTo": "Villanueva",
+  "task": "Bug reports and fix verification",
+  "dueSprintDay": 9,
+  "status": "Passed"
+}
