@@ -1,0 +1,14 @@
+{
+  "task_id": "S3-TST-02",
+  "sprint": 3,
+  "role": "Tester",
+  "assignee": "Villanueva",
+  "title": "Test cases: employee",
+  "status": "Passed",
+  "tested_on": "2026-12-09",
+  "app_url": "http://localhost:5173/users",
+  "observations": [
+    "Created employee 00074 (Bill , Yami) and updated name to Bill , Richard.",
+    "Verified active-record delete protection before soft-deleting and restoring 00074 back to Active (38) with RESTORE audit stamp."
+  ]
+}
