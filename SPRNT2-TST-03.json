@@ -1,0 +1,12 @@
+{
+  "task_id": "S2-TST-03",
+  "sprint": "Sprint 2",
+  "module": "Soft Delete / Restore & Active Children Guard",
+  "tester": "Ylthea Dawn P. Villanueva",
+  "executed_at": "2026-12-09T23:17:00-08:00",
+  "status": "PASSED",
+  "observations": [
+    "Verified active-children delete guard on AD0005 while active price history existed ('Not saved: Cannot delete product row: 1 active related record(s) still exist.').",
+    "Verified soft delete and restore on AD0005 (Shark Plushy) and customers C9006 (Polar Express) and C9007 (Astrid) returning to Active status with RESTORE stamps."
+  ]
+}
