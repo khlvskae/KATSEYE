@@ -1,0 +1,14 @@
+{
+  "task_id": "S3-TST-03",
+  "sprint": 3,
+  "role": "Tester",
+  "assignee": "Villanueva",
+  "title": "Job history tests (effective date, salary)",
+  "status": "Passed",
+  "tested_on": "2026-12-09",
+  "app_url": "http://localhost:5173/users",
+  "observations": [
+    "Tested soft-delete and restore flow on job history entry for employee 00074 (Richard Bill).",
+    "Added and saved job history assignments (2026-12-09 at $500.00 and 2026-12-18 at $12,000.00 for PR1 · Programmer 1, IT · Information Tech) ordered newest-first."
+  ]
+}
