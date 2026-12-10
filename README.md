@@ -60,4 +60,4 @@ Responsible for ensuring the quality, functionality, and reliability of the webs
 
 ---
 
-*Developed as an academic project by the 2BSCS-! team.*
+*Developed as an academic project by the 2BSCS-1 team.*
