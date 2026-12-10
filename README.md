@@ -22,7 +22,7 @@ PROJECT ROLES
 - :: Responsible for designing the overall look, feel, and user experience of the school website. Develops and maintains the design system, creates wireframes and mockups, and establishes consistent visual guidelines to ensure an intuitive and user-friendly interface. Collaborates closely with developers by providing design specifications and assets, reviewing implemented screens, and evaluating their usability to ensure the final product aligns with the intended design and provides a seamless user experience.
 
 - Developer: Norminah Pampa
-  //Builds the application itself, including login, user management, the Customer, Product, HR, and Sales modules, the reports, and the permission checks.
+:: Responsible for developing and implementing the core functionalities of the school website, including user authentication, account management, and the various system modules. Handles the development and integration of frontend and backend components, implements system features and reporting functionalities, and ensures proper access control through role-based permissions. Also works to maintain the application's functionality, reliability, and overall performance while ensuring that all features meet the project's requirements.
 
 - Tester: Ylthea Dawn Villanueva
   //Makes sure the system works by writing test plans and test cases, checking permissions and regressions, and reporting and verifying bugs.
