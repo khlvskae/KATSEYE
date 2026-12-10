@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-## website link: https://katseye-phi.vercel.app/reports
+## website link: [https://katseye-phi.vercel.app/reports](https://katseye-phi.vercel.app/)
 
 **KATSEYE** is a KATSEYE-inspired web application developed using a sample database provided by our professor. The project aims to centralize and streamline essential system workflows through a modern and user-friendly interface.
 
