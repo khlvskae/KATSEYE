@@ -11,9 +11,13 @@
 .orbit-win { width: 90%; height: 88%; display: flex; flex-direction: column; background: var(--o-bg); border-radius: 14px; box-shadow: var(--o-shadow); overflow: hidden; }
 .orbit-bar { display: flex; align-items: center; gap: 4px; padding: 8px 10px; border-bottom: 1px solid var(--o-line); flex: none; }
 .orbit-bar i { width: 7px; height: 7px; border-radius: 50%; background: var(--o-bar); }
+
 .orbit-bar i:first-child { background: #f4b6d2; }
+
 .orbit-url { margin-left: 8px; width: 40%; height: 7px; border-radius: 4px; background: var(--o-bar-2); }
+
 .orbit-page { position: relative; flex: 1; overflow: hidden; background: var(--o-bg); }
+
 .orbit-nav { position: absolute; top: 0; left: 0; right: 0; z-index: 3; display: flex; align-items: center; gap: 6px; padding: 10px 12px; }
 .orbit-nav b { width: 11px; height: 11px; border-radius: 3px; background: #0d0b10; }
 .orbit-nav span { width: 16px; height: 4px; border-radius: 2px; background: var(--o-bar); }
