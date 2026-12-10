@@ -13,10 +13,10 @@ SECTION: 2BSCS-!
 
 PROJECT ROLES
 - Scrum Master: Zyrian Ian ACORDA
-  //Manages the whole flow of the project with the help of the members by setting up the repo and sprint boards, running the reviews and retrospectives, and tracking progress and impediments.
+ Oversees and coordinates the overall project development process to ensure that tasks are organized and completed efficiently. Responsible for setting up and maintaining the project repository and sprint boards, facilitating sprint planning, reviews, and retrospectives, monitoring team progress, and addressing any challenges or impediments that may arise throughout development. Also ensures effective communication and collaboration among team members to keep the project aligned with its goals and deadlines.
 
 - DB Admin: Khrisz Alessandra Cortez
-  //Manages the database by building the tables, seed data, views, queries, and constraints, and by handling indexes, audit logging, and backup and restore.
+  Responsible for designing, developing, and maintaining the project's database to ensure data integrity, consistency, and reliability. Handles the creation and management of database tables, seed data, views, queries, and constraints. Also oversees database optimization through indexing, implements audit logging for tracking database activities, and manages backup and restoration procedures to ensure data security and recovery.
 
 - UI/UX Designer: Ashley Nicole Dobles
   //Designs how the system looks and feels through the design system, wireframes, and mockups, then hands them to the developer and checks the built screens for usability.
