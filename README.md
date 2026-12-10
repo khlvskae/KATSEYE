@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-## website link: https://katseye-phi.vercel.app/reports
-
 **KATSEYE** is a KATSEYE-inspired web application developed using a sample database provided by our professor. The project aims to centralize and streamline essential system workflows through a modern and user-friendly interface.
 
 The application integrates frontend development, structured database schemas, database scripts, and deployment configurations. It provides a centralized platform for different user roles, including **Customers, Administrators, and Super Administrators**, each with specific access levels and permissions.
 
 The system implements role-based access control (RBAC) to ensure that users can only access the features and information permitted by their assigned roles. Lower-level users are restricted from accessing administrative functions and confidential database information, helping maintain data security and integrity.
+
+Link for the project website: https://katseye-phi.vercel.app/reports
 
 ## Technologies Used
 
