@@ -8,7 +8,7 @@ The application integrates frontend development, structured database schemas, da
 
 The system implements role-based access control (RBAC) to ensure that users can only access the features and information permitted by their assigned roles. Lower-level users are restricted from accessing administrative functions and confidential database information, helping maintain data security and integrity.
 
-Link for the project website: https://katseye-phi.vercel.app/reports
+Link for the project website: https://katseye-phi.vercel.app/
 
 ## Technologies Used
 
