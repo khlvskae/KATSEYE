@@ -15,7 +15,7 @@ export const ALL_PERMS = {
   'reports.empJobHistory': 'Employee Job History', 'reports.topSales': 'Top Sales',
 };
 
-// Keep permission checks side-effect free so callers can safely evaluate access multiple times.
+// Align role permission checks with documented access levels so UI guards and backend rules stay consistent.
 export const PERM_GROUPS = [
   { key: 'customers', label: 'Customer Management', view: 'customers.view', items: ['customers.add', 'customers.edit', 'customers.delete'] },
   { key: 'products', label: 'Product Management', view: 'products.view',
